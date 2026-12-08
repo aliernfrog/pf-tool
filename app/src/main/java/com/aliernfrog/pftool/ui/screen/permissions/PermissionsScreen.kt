@@ -1,7 +1,5 @@
 package com.aliernfrog.pftool.ui.screen.permissions
 
-import androidx.compose.material3.ExperimentalMaterial3Api
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.platform.LocalContext
 import com.aliernfrog.pftool.SettingsConstant
@@ -12,7 +10,6 @@ import io.github.aliernfrog.pftool_shared.data.PermissionData
 import io.github.aliernfrog.pftool_shared.ui.screen.permissions.PermissionsScreen
 import io.github.aliernfrog.shared.ui.screen.settings.SettingsDestination
 
-@OptIn(ExperimentalMaterial3Api::class, ExperimentalMaterial3ExpressiveApi::class)
 @Composable
 fun PermissionsScreen(
     vararg permissionsData: PermissionData,

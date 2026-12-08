@@ -1,6 +1,6 @@
 [versions]
-android-plugin = "9.5.2"
-kotlin-plugin = "2.4.21"
+android-plugin = "9.5.3"
+kotlin-plugin = "2.5.0"
 
 android-desugar = "2.1.5"
 
@@ -11,14 +11,14 @@ androidx-lifecycle = "2.11.1"
 androidx-navigation3-core = "1.2.2"
 androidx-splashscreen = "1.2.0"
 
-compose = "1.13.0"
+compose = "1.13.1"
 compose-material-icons = "1.7.8"
 compose-material3 = "1.5.0"
 
 aboutlibraries = "15.3.0"
 coil = "3.6.3"
 dfc = "2.0"
-haze = "2.1.0"
+haze = "2.2.0"
 koin = "4.2.2"
 markdown = "0.7.3"
 shizuku = "13.1.5"

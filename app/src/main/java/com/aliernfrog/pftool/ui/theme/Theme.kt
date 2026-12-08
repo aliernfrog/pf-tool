@@ -4,7 +4,6 @@ import android.annotation.SuppressLint
 import android.app.Activity
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme
-import androidx.compose.material3.ExperimentalMaterial3ExpressiveApi
 import androidx.compose.material3.MaterialExpressiveTheme
 import androidx.compose.material3.MotionScheme
 import androidx.compose.material3.darkColorScheme
@@ -21,7 +20,6 @@ import androidx.core.view.WindowCompat
 import com.aliernfrog.pftool.ui.activity.MainActivity
 import io.github.aliernfrog.shared.ui.theme.supportsMaterialYou
 
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
 @SuppressLint("NewApi")
 @Composable
 fun PFToolTheme(
@@ -54,7 +52,7 @@ fun PFToolTheme(
             @Suppress("DEPRECATION")
             activity.window.statusBarColor = it
             @Suppress("DEPRECATION")
-            if (Build.VERSION.SDK_INT >= 24) activity.window.navigationBarColor = it
+            activity.window.navigationBarColor = it
         }
 
         if (Build.VERSION.SDK_INT >= 29) {

@@ -1,6 +1,5 @@
 package com.aliernfrog.pftool.ui.viewmodel
 
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.lifecycle.ViewModel
 import com.aliernfrog.pftool.util.appSettingsCategories
 import com.aliernfrog.pftool.util.manager.PreferenceManager
@@ -9,7 +8,6 @@ import io.github.aliernfrog.pftool_shared.impl.LocaleManager
 import io.github.aliernfrog.pftool_shared.impl.ProgressState
 import io.github.aliernfrog.shared.impl.VersionManager
 
-@OptIn(ExperimentalMaterial3Api::class)
 class SettingsViewModel(
     val versionManager: VersionManager,
     val localeManager: LocaleManager,
